@@ -15,7 +15,7 @@ const Welcome = () => {
               Comfort
             </span>
             ,{" "}
-            <span className="text-lg md:text-xl lg:text-2xl font-bold text-teal-500">
+            <span className="text-lg md:text-xl lg:text-2xl font-bold text-teal-550">
               Hospitality
             </span>
             , and{" "}
